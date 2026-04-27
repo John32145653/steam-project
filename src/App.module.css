@@ -1,0 +1,18 @@
+.appRoot {
+  display: flex;          /* Sidebar + main content side-by-side */
+  min-height: 100vh;
+  width: 100%;
+  background: #1b2838;
+  color: #c7d5e0;
+}
+
+/* Right side of the screen */
+.mainContent {
+  flex: 1;
+  display: flex;
+  flex-direction: column; /* NavBar on top, pages below */
+  overflow-y: auto;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}

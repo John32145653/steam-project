@@ -1,0 +1,75 @@
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(to bottom, #2a475e, #1b2838);
+  padding: 10px 20px;
+  height: 60px;
+  color: #c7d5e0;
+  font-family: Arial, sans-serif;
+}
+
+.nav-left a {
+  margin-right: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  text-decoration: none;
+  color: #c7d5e0;
+}
+
+.nav-left a:hover {
+  color: #ffffff;
+}
+
+.nav-center {
+  flex: 0 0 300px;
+  display: flex;
+  justify-content: center;
+}
+
+.nav-center input {
+  width: 100%;
+  padding: 6px 10px;
+  border-radius: 3px;
+  border: none;
+  background: #316282;
+  color: white;
+}
+
+.nav-center input::placeholder {
+  color: #c7d5e0;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.nav-right a {
+  text-decoration: none;
+  color: #c7d5e0;
+  font-size: 14px;
+}
+
+.nav-right a:hover {
+  color: #ffffff;
+}
+
+.username {
+  font-size: 14px;
+}
+
+.logout-btn {
+  background: #3d6a8a;
+  border: none;
+  color: #c7d5e0;
+  padding: 4px 10px;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.logout-btn:hover {
+  background: #4c7fa3;
+}

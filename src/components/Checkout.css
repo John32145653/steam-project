@@ -1,0 +1,27 @@
+.checkout-page {
+  padding: 20px;
+  background: #1b2838;
+  min-height: calc(100vh - 60px);
+  color: #c7d5e0;
+}
+
+.checkout-list {
+  margin-top: 10px;
+  margin-bottom: 15px;
+}
+
+.checkout-summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.checkout-summary button {
+  background: #5c7e10;
+  border: none;
+  color: #c7d5e0;
+  padding: 6px 12px;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 13px;
+}

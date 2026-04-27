@@ -1,0 +1,23 @@
+#root {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: content-box; /* IMPORTANT FIX */
+  background: #1b2838;
+  border: none;
+}
+
+#root {
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none !important;
+  outline: none !important;
+  background: #1b2838 !important;
+  box-sizing: content-box !important;
+}
